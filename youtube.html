@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>youtube.com</title>
+  <link rel="stylesheet" href="youtube.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+</head>
+<body>
+  <header>
+    
+    <div class="menu">
+      <i class="fas fa-bars" id="menu-btn"></i>
+   
+      <div class="dropdown" id="dropdown-menu">
+        <a href="#"><i class="fas fa-home"></i> Home</a>
+        <a href="#"><i class="fas fa-bolt"></i> Shorts</a>
+        <a href="#"><i class="fas fa-play-circle"></i> Subscriptions</a>
+        <a href="#"><i class="fas fa-user"></i> You</a>
+        <a href="#"><i class="fas fa-download"></i> Downloads</a>
+      </div>
+    </div>
+
+  
+    <div class="logo">
+      <i class="fa-brands fa-youtube icon-style"></i>
+      <span class="text-style">YouTube</span>
+    </div>
+
+ 
+    <div class="search-box">
+      <input type="text" placeholder="Search">
+      <button><i class="fas fa-magnifying-glass"></i></button>
+    </div>
+
+
+    <div class="header-icons">
+      <button class="mic"><i class="fas fa-microphone"></i></button>
+      <i class="fas fa-video"></i>
+      <i class="fas fa-bell"></i>
+      <i class="fas fa-user-circle"></i>
+    </div>
+  </header>
+<nav class="category-bar">
+    <span>Music</span>
+    <span>Podcast</span>
+    <span>ASMR</span>
+    <span>Sports</span>
+    <span>Gaming</span>
+    <span>News</span>
+    <span>Comedy</span>
+    <span>Live</span>
+    <span>Travel</span>
+    <span>Learning</span>
+  </nav>
+  <section class="video-grid">
+  <div class="video-card">
+    <img src="images/thum1.avif" alt="Video 1">
+    <h4>ASMR Luxurious Curly Hair Scalp Check & Spa: Assessment, Oil, Mask & Detangle: Spray, Wash, Rinse</h4>
+  </div>
+  <div class="video-card">
+    <img src="images/thum2.avif" alt="Video 2">
+    <h4>Passion - Whom Shall I Fear [God of Angel Armies] [feat. Chris Tomlin] ft. Chris Tomlin
+
+</h4>
+  </div>
+  <div class="video-card">
+    <img src="images/thumb3.avif" alt="Video 3">
+    <h4>Become the captain of your own spaceship and grow in an ever-expanding sandbox
+Sponsored
+EVE Online</h4>
+  </div>
+  <div class="video-card">
+    <img src="images/thumb4.avif" alt="Video 4">
+    <h4>Video Title 4</h4>
+  </div>
+  <div class="video-card">
+    <img src="images/thumb5.avif" alt="Video 5">
+    <h4>Video Title 5</h4>
+  </div>
+  <div class="video-card">
+    <img src="images/thumb6.avif" alt="Video 6">
+    <h4>Video Title 6</h4>
+  </div>
+</section>
+
+  <script>
+   
+    document.getElementById("menu-btn").addEventListener("click", function() {
+      document.getElementById("dropdown-menu").classList.toggle("show");
+    });
+  </script>
+</body>
+</html>
+
